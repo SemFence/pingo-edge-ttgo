@@ -1,6 +1,6 @@
 # Licenças
 
-`index.html` é um arquivo só e leva dentro dele:
+`index.html` e os arquivos de `firmware/` levam dentro deles:
 
 | Parte | Origem | Licença |
 |---|---|---|
@@ -12,4 +12,4 @@
 | Dicionário de pronúncia | derivado do Portuguese (Brazil) MFA dictionary v2.0.0a, Montreal Forced Aligner | [CC BY 4.0](LICENSES/MFA-dictionary-CC-BY-4.0.md) |
 | Sistema da placa | [ESP-IDF 5.5.7](https://github.com/espressif/esp-idf), Espressif | [Apache-2.0](LICENSES/ESP-IDF-Apache-2.0.txt) |
 | Núcleo de tarefas e biblioteca C, dentro do ESP-IDF | FreeRTOS e newlib | [MIT](LICENSES/FreeRTOS-MIT.txt), [newlib](LICENSES/newlib.txt) |
-| Letras da tela | DejaVu Sans Mono | [DejaVu/Bitstream Vera](LICENSES/DejaVu-Sans-Mono.txt) |
+| Letras da tela (só na TTGO) | DejaVu Sans Mono | [DejaVu/Bitstream Vera](LICENSES/DejaVu-Sans-Mono.txt) |
