@@ -2,7 +2,7 @@
 
 Voz em português do Brasil gerada dentro de um ESP32. A página instala o firmware pela USB, manda o texto e recebe o áudio.
 
-**Abrir: https://semfence.github.io/pingo-ttgo/** (Chrome ou Edge, no computador)
+**Abrir: https://semfence.github.io/pingo-edge-ttgo/** (Chrome ou Edge, no computador)
 
 1. Ligue uma **TTGO T-Display V1** (ESP32, tela de 135×240) na USB e clique em **Conectar**.
 2. Clique em **Instalar firmware**. Isso substitui o programa que está na placa.
