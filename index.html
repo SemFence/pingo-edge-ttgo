@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>pingo na TTGO</title>
+<title>pingo-ptbr-edge na TTGO</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230f2a43'/%3E%3Cg transform='translate(11.7 6) scale(0.03306)' fill='white'%3E%3Cpath d='M0 62.5 A62.5 62.5 0 0 1 125 62.5 L125 208 Q125 220 116.8 228.8 L50 300 L116.8 371.2 Q125 380 125 392 L125 472.5 A62.5 62.5 0 0 1 0 472.5 Z'/%3E%3Cpath d='M260 130 A60 60 0 0 0 140 130 L140 208 Q140 220 148.2 228.8 L215 300 L148.2 371.2 Q140 380 140 392 L140 545 A60 60 0 0 0 260 545 Z'/%3E%3C/g%3E%3C/svg%3E">
 <style>
   :root { --paper: #f9fafb; --ink: #1a232e; --muted: #5a6675; --line: #d0d7de; --panel: #fff; --soft: #f0f4f8; --accent: #0f2a43; --accent-ink: #fff; --teal: #137a6c; --amber: #a86200; --sky: #1f66b8; --red: #b3261e;
@@ -46,7 +46,7 @@
 </head>
 <body>
 <main>
-  <header><h1>pingo na TTGO</h1><p>Instala o firmware na placa pela USB, manda o texto e recebe a voz gerada nela. Serve para a TTGO T-Display V1 (ESP32), no Chrome ou no Edge do computador.</p></header>
+  <header><h1>pingo-ptbr-edge na TTGO</h1><p>O modelo <b>edge</b> é a edição do pingo-ptbr para microcontrolador. Esta página instala o firmware na placa pela USB, manda o texto e recebe a voz gerada nela. Serve para a TTGO T-Display V1 (ESP32), no Chrome ou no Edge do computador.</p></header>
 
   <section id="board"><div class="row">
     <div class="grow"><b><i class="dot"></i><span id="board-name" style="color:inherit;font-size:inherit">Placa desconectada</span></b><span id="board-info">Ligue a TTGO T-Display na USB e conecte.</span></div>
@@ -70,7 +70,7 @@
     <div id="result" hidden>
       <audio id="audio" controls></audio>
       <dl><div><dt>Áudio</dt><dd id="m-audio"></dd></div><div><dt>Tempo na placa</dt><dd id="m-time"></dd></div><div><dt>Tempo real</dt><dd id="m-speed"></dd></div><div><dt>Primeiro som em</dt><dd id="m-first"></dd></div></dl>
-      <div class="row" style="margin-top:14px"><a id="download" download="pingo-ttgo.wav" style="color:inherit">Baixar WAV</a></div>
+      <div class="row" style="margin-top:14px"><a id="download" download="pingo-ptbr-edge.wav" style="color:inherit">Baixar WAV</a></div>
     </div>
     <details><summary>Mensagens da placa</summary><pre id="log"></pre></details>
   </section>
@@ -139,8 +139,8 @@ async function guarded(work) {
 }
 $("connect").onclick = () => guarded(async () => {
   if (!navigator.serial) throw new Error("este navegador não tem Web Serial. Use o Chrome ou o Edge no computador");
-  port = await navigator.serial.requestPort({ filters: FILTERS }); title("Conectando", "Procurando o firmware do pingo na placa.");
-  if (!await attach()) title("Placa sem o firmware do pingo", "Instale agora. Isso substitui o programa que está nela.");
+  port = await navigator.serial.requestPort({ filters: FILTERS }); title("Conectando", "Procurando o firmware do pingo-ptbr-edge na placa.");
+  if (!await attach()) title("Placa sem o firmware do pingo-ptbr-edge", "Instale agora. Isso substitui o programa que está nela.");
 });
 $("install").onclick = () => guarded(async () => {
   const bar = $("install-bar"); bar.hidden = false; title("Instalando", "Não desligue a placa.");

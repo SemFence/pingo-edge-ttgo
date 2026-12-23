@@ -1,6 +1,6 @@
-# pingo na TTGO
+# pingo-ptbr-edge na TTGO
 
-Voz em português do Brasil gerada dentro de um ESP32. A página instala o firmware pela USB, manda o texto e recebe o áudio.
+O **pingo-ptbr-edge**, a edição do pingo-ptbr para microcontrolador, gerando voz em português do Brasil dentro de um ESP32. A página instala o firmware pela USB, manda o texto e recebe o áudio.
 
 **Abrir: https://semfence.github.io/pingo-edge-ttgo/** (Chrome ou Edge, no computador)
 
