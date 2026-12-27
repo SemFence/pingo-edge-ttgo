@@ -23,4 +23,6 @@ O **pingo-ptbr-edge**, a edição do pingo-ptbr para microcontrolador, gerando v
 
 Testou numa placa da lista? Conte em [Issues](https://github.com/SemFence/pingo-edge-ttgo/issues).
 
-O modelo é o [pingo-ptbr-edge](https://huggingface.co/semfence/pingo-ptbr-edge), com 379.814 parâmetros. `index.html` leva a página, o fonemizador e o dicionário; `firmware/` tem o que é gravado em cada placa, baixado só na hora de instalar. Licenças em [THIRD_PARTY.md](THIRD_PARTY.md).
+O modelo é o [pingo-ptbr-edge](https://huggingface.co/semfence/pingo-ptbr-edge), com 379.814 parâmetros. `index.html` leva a página, o fonemizador e o dicionário; `firmware/` tem o que é gravado em cada placa, baixado só na hora de instalar. 
+
+Livre para uso não comercial; uso comercial só com autorização por escrito da [SemFence](https://semfence.com). Licenças em [THIRD_PARTY.md](THIRD_PARTY.md).
